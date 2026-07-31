@@ -1,0 +1,14 @@
+# Large model files
+*.gguf
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Temp
+/tmp/
