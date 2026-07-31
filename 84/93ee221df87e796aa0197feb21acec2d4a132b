@@ -1,0 +1,27 @@
+README.md
+  s_0a37049b4e6abe::t_a1482c340ecccd 1-103
+scripts/ocr.sh
+  s_0a37049b4e6abe::t_afd20adc0ae00f 1-238
+scripts/setup.sh
+  s_0a37049b4e6abe::t_79d9e15f98051a 1-54
+docs/unlimited-ocr-research.md
+  s_0a37049b4e6abe::t_64ec18a47c7eb7 1-76
+.gitignore
+  s_0a37049b4e6abe::t_7228960fdc2cb2 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.38-trip",
+  "base_commit_sha": "8493ee221df87e796aa0197feb21acec2d4a132b",
+  "prompts": {},
+  "sessions": {
+    "s_0a37049b4e6abe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e907aecf-fa85-4c7d-b5da-743306ca6288",
+        "model": "ep-5e9quh5a"
+      },
+      "human_author": "Anuj Bansal <anujbansal.rml@gmail.com>"
+    }
+  }
+}
